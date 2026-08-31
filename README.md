@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Mohit Kumawat (MT Projects)<br>🎓 B.Tech Computer Science (1st Year) student at IES College, Indore.<br>💻 Passionate about building functional web applications, e-commerce platforms, and AI-powered utilities.<br><br>🛠️ What I Do:<br>• Developing full-stack E-commerce websites with working product sales and management.<br>• Building automation tools (like Meesho-style auto-listing and sender utilities).<br>• Creating AI-integrated web tools and custom applications.<br><br>🚀 Branding: All my projects are built and published under "Project by MT".<br>📫 Reach out to collaborate or check out my repositories below!<br>
+👋 Hi, I'm Mohit Kumawat (MT Projects)<br>🎓 B.Tech Computer Science (1st Year) student at prestige College, Indore.<br>💻 Passionate about building functional web applications, e-commerce platforms, and AI-powered utilities.<br><br>🛠️ What I Do:<br>• Developing full-stack E-commerce websites with working product sales and management.<br>• Building automation tools (like Meesho-style auto-listing and sender utilities).<br>• Creating AI-integrated web tools and custom applications.<br><br>🚀 Branding: All my projects are built and published under "Project by MT".<br>📫 Reach out to collaborate or check out my repositories below!<br>
 
 
 ## 🌐 Socials:
